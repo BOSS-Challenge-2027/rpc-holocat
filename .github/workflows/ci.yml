@@ -22,6 +22,7 @@ defaults:
 
 jobs:
   functional-tests:
+    if: github.actor != 'diogenes-boss[bot]'   # the commit GitHub makes when generating a participant repo is not a submission
     name: 'Ubuntu 24.04, functional tests'
     runs-on: ubuntu-24.04
     timeout-minutes: 120
